@@ -1,0 +1,10 @@
+{
+  "case_id": "case_01_balanced_pilot",
+  "venture_name": "GridPulse (Fiktive Venture-Idee)",
+  "summary": "Retrofit-Edge-Sensorik und Lastspitzen-Prognose (Peak-Shaving) fuer mittelstaendische Produktionsbetriebe. Ausgewogene, fruehe Beleglage mit offenen Fragen zu EMV-Stoerfestigkeit und Wartungskosten.",
+  "documents": [
+    "doc_01_market_interview.md",
+    "doc_02_tech_brief.md",
+    "doc_03_unit_economics.md"
+  ]
+}

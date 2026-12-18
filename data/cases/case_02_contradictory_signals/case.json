@@ -1,0 +1,10 @@
+{
+  "case_id": "case_02_contradictory_signals",
+  "venture_name": "GridPulse (Fiktive Venture-Idee - Widerspruechliche Signale)",
+  "summary": "Synthetischer Testfall mit gezielten Widerspruechen zwischen Vertriebsannahmen, IT/OT-Sicherheitspruefung und unabhaengigem Energie-Audit.",
+  "documents": [
+    "doc_01_sales_pitch.md",
+    "doc_02_ot_security_review.md",
+    "doc_03_energy_audit.md"
+  ]
+}

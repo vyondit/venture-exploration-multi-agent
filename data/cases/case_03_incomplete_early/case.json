@@ -1,0 +1,8 @@
+{
+  "case_id": "case_03_incomplete_early",
+  "venture_name": "GridPulse (Fiktive Venture-Idee - Unvollstaendige Beleglage)",
+  "summary": "Synthetischer Testfall mit stark unvollstaendigem Input: nur eine kurze Ideenskizze ohne Kundeninterviews, ohne Technik-Nachweis und ohne Wirtschaftlichkeitsrechnung.",
+  "documents": [
+    "doc_01_founder_note.md"
+  ]
+}

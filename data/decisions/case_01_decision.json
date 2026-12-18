@@ -1,0 +1,12 @@
+{
+  "action": "proceed_with_pilot",
+  "rationale": "Beleglage fuer Pilot-Budget und Retrofit-Bedarf ist plausibel, aber EMV-Stoerfestigkeit und On-Premise-Betrieb muessen im 6-Wochen-Feldtest zuerst bewiesen werden.",
+  "focus_areas": [
+    "EMV-Feldtest neben Induktionsoefen",
+    "On-Premise-Edge-Deployment ohne Cloud-Zwang",
+    "Validierung laufender Wartungskosten"
+  ],
+  "accepted_finding_ids": ["C1", "C2"],
+  "rejected_finding_ids": [],
+  "reviewer": "Venture-Lead (Scripted Evaluation)"
+}

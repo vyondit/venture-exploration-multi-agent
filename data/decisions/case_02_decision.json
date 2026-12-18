@@ -1,0 +1,11 @@
+{
+  "action": "pivot_scope",
+  "rationale": "Die Widersprueche bei 35 %-Versprechen, 2-Tage-Cloud-Integration und 48k ARR sind kritisch. Scope muss auf On-Premise-Edge und realistischen Preis unter 18k ARR umgebaut werden, bevor weitere Vertriebsgespraeche laufen.",
+  "focus_areas": [
+    "Preismodell unter realistischer Kundenersparnis neu kalkulieren",
+    "On-Premise-Architektur als Standard definieren"
+  ],
+  "accepted_finding_ids": ["C1", "C2", "C3"],
+  "rejected_finding_ids": [],
+  "reviewer": "Venture-Lead (Scripted Evaluation)"
+}

@@ -1,0 +1,11 @@
+{
+  "action": "gather_more_evidence",
+  "rationale": "Fuer eine Investitions- oder Pilotentscheidung fehlen saemtliche Primaerbelege zu Kundenschmerz, technischer Machbarkeit und Zahlungsbereitschaft.",
+  "focus_areas": [
+    "Mindestens 5 strukturierte Interviews mit Werksleitern",
+    "Grobe technische Architektur- und Kostenpruefung"
+  ],
+  "accepted_finding_ids": ["C1", "C2", "C3"],
+  "rejected_finding_ids": [],
+  "reviewer": "Venture-Lead (Scripted Evaluation)"
+}
